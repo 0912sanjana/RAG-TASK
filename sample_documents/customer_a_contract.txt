@@ -1,0 +1,12 @@
+Customer A Contract Agreement
+
+Parties:
+- Vendor Inc.
+- Customer A
+
+Term: 24 months starting from January 1, 2025.
+Value: $500,000 USD
+Termination: 30 days written notice.
+Confidentiality: Strict non-disclosure of all terms herein.
+Contact: admin@customera.example.com
+Phone: 555-0100

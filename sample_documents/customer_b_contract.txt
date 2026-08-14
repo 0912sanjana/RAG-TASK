@@ -1,0 +1,12 @@
+Customer B Contract Agreement
+
+Parties:
+- Vendor Inc.
+- Customer B
+
+Term: 12 months starting from June 1, 2025.
+Value: $100,000 USD
+Termination: 90 days written notice.
+Confidentiality: Standard non-disclosure of all terms herein.
+Contact: admin@customerb.example.com
+Phone: 555-0200
